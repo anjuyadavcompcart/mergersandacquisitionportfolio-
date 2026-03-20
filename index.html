@@ -1,0 +1,2121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cross-Border M&A Transaction — Anju Yadav | Legal Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --navy: #0d2240;
+      --navy-mid: #1a3a5c;
+      --navy-light: #2c5282;
+      --gold: #b8860b;
+      --gold-light: #d4a017;
+      --cream: #faf8f5;
+      --white: #ffffff;
+      --gray-100: #f7f8fa;
+      --gray-200: #eef0f4;
+      --gray-300: #d1d5db;
+      --gray-500: #6b7280;
+      --gray-700: #374151;
+      --gray-900: #111827;
+      --red: #c0392b;
+      --green: #16a34a;
+      --amber: #d97706;
+      --blue-soft: #e8f0fb;
+      --font-sans: 'DM Sans', 'Calibri', sans-serif;
+      --font-serif: 'DM Serif Display', Georgia, serif;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--white);
+      color: var(--gray-900);
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--navy);
+      border-bottom: 3px solid var(--gold);
+      padding: 0 2rem;
+    }
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+    }
+    .nav-brand {
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--white);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+    .nav-brand span { color: var(--gold-light); }
+    .nav-links {
+      display: flex;
+      gap: 0;
+      list-style: none;
+    }
+    .nav-links a {
+      display: block;
+      padding: 0 1rem;
+      height: 60px;
+      line-height: 60px;
+      color: rgba(255,255,255,0.75);
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: all 0.2s;
+      border-bottom: 3px solid transparent;
+      margin-bottom: -3px;
+    }
+    .nav-links a:hover {
+      color: var(--white);
+      border-bottom-color: var(--gold-light);
+    }
+    .hamburger { display: none; cursor: pointer; }
+    .hamburger span {
+      display: block; width: 22px; height: 2px;
+      background: white; margin: 5px 0; transition: 0.3s;
+    }
+
+    /* ─── HERO ─── */
+    #home {
+      background: var(--navy);
+      padding: 5rem 2rem 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+    #home::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(184,134,11,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    #home::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+    .hero-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(184,134,11,0.15);
+      color: var(--gold-light);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.85rem;
+      border-radius: 2px;
+      border: 1px solid rgba(184,134,11,0.3);
+      margin-bottom: 1.5rem;
+    }
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 4vw, 3rem);
+      color: var(--white);
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+      max-width: 800px;
+    }
+    .hero-subtitle {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 2.5rem;
+      font-style: italic;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .hero-meta-item label {
+      display: block;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold-light);
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+    .hero-meta-item p {
+      color: var(--white);
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .hero-intro {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-left: 3px solid var(--gold);
+      padding: 1.5rem 1.75rem;
+      border-radius: 2px;
+      max-width: 900px;
+      margin-bottom: 2rem;
+    }
+    .hero-intro p {
+      color: rgba(255,255,255,0.82);
+      font-size: 0.92rem;
+      line-height: 1.75;
+    }
+    .hero-prepared {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.45);
+      letter-spacing: 0.04em;
+    }
+    .hero-prepared strong { color: rgba(255,255,255,0.75); }
+    .nav-pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: 2rem;
+    }
+    .nav-pill {
+      display: inline-block;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.7);
+      font-size: 0.75rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 20px;
+      text-decoration: none;
+      transition: all 0.2s;
+      font-weight: 500;
+    }
+    .nav-pill:hover {
+      background: rgba(184,134,11,0.2);
+      border-color: var(--gold);
+      color: var(--white);
+    }
+
+    /* ─── SECTION WRAPPER ─── */
+    section { padding: 4rem 2rem; }
+    section:nth-child(even) { background: var(--gray-100); }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-header { margin-bottom: 2.5rem; }
+    .section-number {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.4rem, 2.5vw, 2rem);
+      color: var(--navy);
+      line-height: 1.25;
+    }
+    .section-desc {
+      margin-top: 0.65rem;
+      color: var(--gray-500);
+      font-size: 0.9rem;
+      max-width: 680px;
+    }
+    .divider {
+      width: 48px; height: 3px;
+      background: var(--gold);
+      margin: 1rem 0 1.5rem;
+    }
+
+    /* ─── TRANSACTION OVERVIEW ─── */
+    .party-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 1.5rem;
+      align-items: center;
+      margin-bottom: 2.5rem;
+    }
+    .party-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-top: 3px solid var(--navy);
+      padding: 1.5rem 1.75rem;
+      border-radius: 2px;
+    }
+    .party-card.target { border-top-color: var(--gold); }
+    .party-role {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.4rem;
+    }
+    .party-card.target .party-role { color: var(--gold); }
+    .party-name {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      margin-bottom: 0.3rem;
+    }
+    .party-detail { font-size: 0.82rem; color: var(--gray-500); }
+    .arrow-box {
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--gray-500);
+    }
+    .arrow-box .arrow-line {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0.25rem;
+    }
+    .arrow-line::before, .arrow-line::after {
+      content: '';
+      display: block;
+      width: 24px; height: 2px;
+      background: var(--navy-mid);
+    }
+    .deal-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .stat-box {
+      background: var(--navy);
+      color: var(--white);
+      padding: 1.25rem 1.5rem;
+      border-radius: 2px;
+    }
+    .stat-box label {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold-light);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    .stat-box .val {
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+    .deal-structure-note {
+      background: var(--blue-soft);
+      border-left: 3px solid var(--navy-light);
+      padding: 1rem 1.25rem;
+      font-size: 0.85rem;
+      color: var(--navy);
+      border-radius: 0 2px 2px 0;
+    }
+
+    /* ─── LEGAL FRAMEWORK ─── */
+    .law-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+    .law-group {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .law-group-header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 0.75rem 1.25rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .law-group-header .flag { font-size: 1rem; }
+    .law-item {
+      padding: 0.85rem 1.25rem;
+      border-bottom: 1px solid var(--gray-200);
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+    .law-item:last-child { border-bottom: none; }
+    .law-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+      margin-top: 0.55rem;
+    }
+    .law-name {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--gray-900);
+    }
+    .law-desc {
+      font-size: 0.77rem;
+      color: var(--gray-500);
+      margin-top: 0.15rem;
+      line-height: 1.5;
+    }
+    .law-tag {
+      display: inline-block;
+      font-size: 0.63rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.15rem 0.5rem;
+      border-radius: 2px;
+      margin-top: 0.3rem;
+    }
+    .tag-critical { background: #fef2f2; color: var(--red); }
+    .tag-key { background: #fffbeb; color: #92400e; }
+    .tag-important { background: #f0fdf4; color: #14532d; }
+
+    /* ─── DUE DILIGENCE INDEX ─── */
+    .dd-summary-row {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+    .dd-stat {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      padding: 0.85rem 1.25rem;
+      border-radius: 2px;
+      min-width: 130px;
+    }
+    .dd-stat .num {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1;
+    }
+    .dd-stat .lbl {
+      font-size: 0.72rem;
+      color: var(--gray-500);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .dd-stat.red .num { color: var(--red); }
+    .dd-workstream {
+      margin-bottom: 2rem;
+    }
+    .dd-ws-header {
+      background: var(--navy-mid);
+      color: var(--white);
+      padding: 0.6rem 1.25rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .dd-ws-count {
+      font-size: 0.7rem;
+      background: rgba(255,255,255,0.15);
+      padding: 0.15rem 0.5rem;
+      border-radius: 10px;
+    }
+    .dd-table { width: 100%; border-collapse: collapse; }
+    .dd-table th {
+      background: var(--gray-100);
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gray-500);
+      padding: 0.6rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--gray-300);
+    }
+    .dd-table td {
+      padding: 0.75rem 1rem;
+      font-size: 0.83rem;
+      border-bottom: 1px solid var(--gray-200);
+      vertical-align: top;
+    }
+    .dd-table tr:last-child td { border-bottom: none; }
+    .dd-table tr:hover td { background: var(--gray-100); }
+    .status-badge {
+      display: inline-block;
+      padding: 0.2rem 0.65rem;
+      border-radius: 12px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+    .status-cleared { background: #dcfce7; color: #15803d; }
+    .status-review { background: #fef9c3; color: #854d0e; }
+    .status-received { background: #e0f2fe; color: #0369a1; }
+    .status-redflag { background: #fee2e2; color: #b91c1c; }
+    .status-pending { background: #f1f5f9; color: #475569; }
+
+    /* ─── RED FLAG SUMMARY ─── */
+    .redflag-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 1.25rem;
+    }
+    .redflag-card {
+      background: var(--white);
+      border: 1px solid #fecaca;
+      border-top: 4px solid var(--red);
+      padding: 1.5rem;
+      border-radius: 2px;
+    }
+    .rf-number {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--red);
+      margin-bottom: 0.5rem;
+    }
+    .rf-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      margin-bottom: 0.6rem;
+    }
+    .rf-desc {
+      font-size: 0.8rem;
+      color: var(--gray-700);
+      line-height: 1.6;
+      margin-bottom: 0.75rem;
+    }
+    .rf-rec {
+      font-size: 0.78rem;
+      color: var(--navy);
+      background: var(--blue-soft);
+      padding: 0.6rem 0.85rem;
+      border-left: 2px solid var(--navy-light);
+      border-radius: 0 2px 2px 0;
+    }
+    .rf-rec strong { display: block; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.2rem; color: var(--navy-mid); }
+
+    /* ─── KEY TERMS SUMMARY ─── */
+    .agreement-tabs {
+      display: flex;
+      gap: 0;
+      border-bottom: 2px solid var(--gray-200);
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      padding: 0.75rem 1.5rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--gray-500);
+      background: none;
+      border: none;
+      cursor: pointer;
+      border-bottom: 3px solid transparent;
+      margin-bottom: -2px;
+      transition: all 0.2s;
+      font-family: var(--font-sans);
+    }
+    .tab-btn:hover { color: var(--navy); }
+    .tab-btn.active {
+      color: var(--navy);
+      border-bottom-color: var(--navy);
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .agreement-header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 1.5rem 2rem;
+      border-radius: 2px 2px 0 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .agreement-header h3 {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 400;
+    }
+    .agreement-header p {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.6);
+      margin-top: 0.25rem;
+    }
+    .agreement-badge {
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 0.3rem 0.75rem;
+      border-radius: 2px;
+      white-space: nowrap;
+    }
+    .terms-grid {
+      border: 1px solid var(--gray-200);
+      border-top: none;
+      border-radius: 0 0 2px 2px;
+      overflow: hidden;
+    }
+    .term-row {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      border-bottom: 1px solid var(--gray-200);
+    }
+    .term-row:last-child { border-bottom: none; }
+    .term-label {
+      background: var(--gray-100);
+      padding: 0.9rem 1.25rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--navy);
+      border-right: 1px solid var(--gray-200);
+      display: flex;
+      align-items: center;
+    }
+    .term-value {
+      padding: 0.9rem 1.25rem;
+      font-size: 0.84rem;
+      color: var(--gray-700);
+      line-height: 1.65;
+    }
+    .term-value.highlight {
+      background: #fffbeb;
+    }
+    .inline-tag {
+      display: inline-block;
+      background: var(--navy);
+      color: var(--white);
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.15rem 0.5rem;
+      border-radius: 2px;
+      margin-left: 0.4rem;
+      vertical-align: middle;
+    }
+
+    /* ─── AMENDMENT TRACKER ─── */
+    .amendment-note {
+      background: var(--blue-soft);
+      border: 1px solid #bfdbfe;
+      border-radius: 2px;
+      padding: 1rem 1.25rem;
+      font-size: 0.85rem;
+      color: var(--navy);
+      margin-bottom: 2rem;
+    }
+    .amendment-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: 2px;
+      margin-bottom: 1.25rem;
+      overflow: hidden;
+    }
+    .amendment-card-header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .amendment-card-header h4 {
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    .amend-priority {
+      font-size: 0.65rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 0.2rem 0.6rem;
+      border-radius: 2px;
+    }
+    .prio-high { background: #fee2e2; color: #b91c1c; }
+    .prio-medium { background: #fef9c3; color: #92400e; }
+    .prio-low { background: #dcfce7; color: #15803d; }
+    .amendment-body {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-top: 1px solid var(--gray-200);
+    }
+    .amend-col {
+      padding: 1.1rem 1.25rem;
+    }
+    .amend-col:first-child {
+      border-right: 1px solid var(--gray-200);
+      background: #fff5f5;
+    }
+    .amend-col:last-child { background: #f0fdf4; }
+    .amend-col-label {
+      font-size: 0.65rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gray-500);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .amend-col-label .dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+    }
+    .dot-red { background: var(--red); }
+    .dot-green { background: var(--green); }
+    .amend-col p {
+      font-size: 0.82rem;
+      color: var(--gray-700);
+      font-style: italic;
+      line-height: 1.6;
+      padding: 0.75rem;
+      background: rgba(255,255,255,0.6);
+      border-radius: 2px;
+      border: 1px solid rgba(0,0,0,0.06);
+    }
+    .amend-rationale {
+      padding: 0.75rem 1.25rem;
+      background: var(--gray-100);
+      border-top: 1px solid var(--gray-200);
+      font-size: 0.78rem;
+      color: var(--gray-700);
+    }
+    .amend-rationale strong {
+      color: var(--navy);
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-right: 0.4rem;
+    }
+    .amendment-instruction {
+      padding: 0.75rem 1.25rem;
+      background: #fffbeb;
+      border-top: 1px solid #fde68a;
+      font-size: 0.8rem;
+      color: #92400e;
+      border-bottom: 1px solid var(--gray-200);
+    }
+    .amendment-instruction strong {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-right: 0.4rem;
+    }
+
+    /* ─── METHODOLOGY ─── */
+    .method-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+    }
+    .method-card {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      padding: 1.5rem;
+      border-radius: 2px;
+    }
+    .method-icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+    .method-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.4rem;
+    }
+    .method-desc {
+      font-size: 0.8rem;
+      color: var(--gray-500);
+      line-height: 1.6;
+    }
+    .sources-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin-top: 1.5rem;
+    }
+    .sources-list li {
+      font-size: 0.78rem;
+      color: var(--gray-600);
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+    .sources-list li::before {
+      content: '→';
+      color: var(--gold);
+      font-size: 0.75rem;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--navy);
+      padding: 2.5rem 2rem;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.78rem;
+    }
+    .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer-brand {
+      font-weight: 700;
+      color: var(--white);
+      font-size: 0.85rem;
+    }
+    .footer-brand span { color: var(--gold-light); }
+    .footer-links {
+      display: flex;
+      gap: 1.5rem;
+    }
+    .footer-links a {
+      color: rgba(255,255,255,0.45);
+      text-decoration: none;
+      transition: color 0.2s;
+      font-size: 0.75rem;
+    }
+    .footer-links a:hover { color: var(--gold-light); }
+    .footer-disclaimer {
+      max-width: 1100px;
+      margin: 1.5rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 0.73rem;
+      color: rgba(255,255,255,0.35);
+      line-height: 1.6;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 800px) {
+      .nav-links { display: none; }
+      .hamburger { display: block; }
+      .law-grid { grid-template-columns: 1fr; }
+      .party-grid { grid-template-columns: 1fr; }
+      .arrow-box { transform: rotate(90deg); }
+      .redflag-grid { grid-template-columns: 1fr; }
+      .term-row { grid-template-columns: 1fr; }
+      .term-label { border-right: none; border-bottom: 1px solid var(--gray-200); }
+      .amendment-body { grid-template-columns: 1fr; }
+      .amend-col:first-child { border-right: none; border-bottom: 1px solid var(--gray-200); }
+      .sources-list { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ─── NAVIGATION ─── -->
+<nav>
+  <div class="nav-inner">
+    <a href="#home" class="nav-brand">Anju Yadav <span>/ Legal Portfolio</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Overview</a></li>
+      <li><a href="#transaction">Transaction</a></li>
+      <li><a href="#legal">Legal Framework</a></li>
+      <li><a href="#diligence">Due Diligence</a></li>
+      <li><a href="#redflags">Red Flags</a></li>
+      <li><a href="#keyterms">Key Terms</a></li>
+      <li><a href="#amendments">Amendments</a></li>
+      <li><a href="#methodology">Methodology</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="home" style="padding:5rem 2rem 4rem;">
+  <div class="hero-inner">
+    <div class="hero-tag">Legal Specialist Portfolio Project · Cross-Border M&amp;A · 2026</div>
+    <h1 class="hero-title">Apex Capital Partners LLP Acquisition of PayFlow Technologies Private Limited</h1>
+    <p class="hero-subtitle">A Cross-Border Share Purchase Transaction — Due Diligence, Key Terms Analysis &amp; Agreement Amendment Review</p>
+    <div class="hero-meta">
+      <div class="hero-meta-item">
+        <label>Transaction Type</label>
+        <p>Cross-Border Share Purchase</p>
+      </div>
+      <div class="hero-meta-item">
+        <label>Jurisdictions</label>
+        <p>England &amp; Wales · India</p>
+      </div>
+      <div class="hero-meta-item">
+        <label>Deal Value</label>
+        <p>INR 850 Crore (~£80M)</p>
+      </div>
+      <div class="hero-meta-item">
+        <label>Sector</label>
+        <p>Financial Technology · Payments</p>
+      </div>
+      <div class="hero-meta-item">
+        <label>Stake Acquired</label>
+        <p>80% Equity</p>
+      </div>
+      <div class="hero-meta-item">
+        <label>Governing Law</label>
+        <p>English Law (SPA) · Indian Law (Target)</p>
+      </div>
+    </div>
+    <div class="hero-intro">
+      <p>This project simulates the work of a Legal Specialist supporting the Clifford Chance London team on a cross-border acquisition by UK private equity firm Apex Capital Partners LLP of an 80% stake in PayFlow Technologies Private Limited, an Indian payments and digital lending fintech regulated by the Reserve Bank of India. The project covers the full transaction support workflow: due diligence document review and indexing across four workstreams (34 documents, 41% clearance rate), identification and mitigation of 3 material red flags, key terms summaries of three principal transaction agreements, and 5 amendment instructions from the Clifford Chance London team applied to provisions of the Share Purchase Agreement. All companies, individuals, and transaction details are entirely fictional and created for portfolio demonstration purposes.</p>
+    </div>
+      <p class="hero-prepared">Prepared by <strong>Anju Yadav, Advocate (Campus Law Centre, Faculty of Law, University of Delhi)</strong> · Cross-Border M&amp;A Transaction Support Portfolio · March 2026</p>
+    <div class="nav-pill-row">
+      <a href="#transaction" class="nav-pill">Transaction Overview →</a>
+      <a href="#legal" class="nav-pill">Legal Framework →</a>
+      <a href="#diligence" class="nav-pill">Due Diligence Index →</a>
+      <a href="#redflags" class="nav-pill">Red Flag Summary →</a>
+      <a href="#keyterms" class="nav-pill">Key Terms Summary →</a>
+      <a href="#amendments" class="nav-pill">Amendment Tracker →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TRANSACTION OVERVIEW ─── -->
+<section id="transaction">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">Section 01</span>
+      <h2 class="section-title">Transaction Overview</h2>
+      <div class="divider"></div>
+      <p class="section-desc">Structure, parties, and key commercial parameters of the proposed acquisition.</p>
+    </div>
+
+    <div class="party-grid">
+      <div class="party-card">
+        <div class="party-role">Acquirer</div>
+        <div class="party-name">Apex Capital Partners LLP</div>
+        <div class="party-detail">Incorporated in England &amp; Wales · Private Equity</div>
+        <div class="party-detail" style="margin-top:0.5rem;">Registered Address: 1 Canada Square, Canary Wharf, London, E14 5AB</div>
+      </div>
+      <div class="arrow-box">
+        <div class="arrow-line">80% Stake</div>
+        <div style="font-size:0.7rem;color:var(--gray-500);">INR 850 Cr</div>
+      </div>
+      <div class="party-card target">
+        <div class="party-role">Target</div>
+        <div class="party-name">PayFlow Technologies Pvt. Ltd.</div>
+        <div class="party-detail">Incorporated in India · CIN: U74900MH2018PTC312456</div>
+        <div class="party-detail" style="margin-top:0.5rem;">Registered Address: BKC, Bandra (East), Mumbai, Maharashtra 400051</div>
+      </div>
+    </div>
+
+    <div class="deal-stats">
+      <div class="stat-box">
+        <label>Transaction Structure</label>
+        <div class="val">Share Purchase</div>
+      </div>
+      <div class="stat-box">
+        <label>Consideration</label>
+        <div class="val">INR 850 Crore</div>
+      </div>
+      <div class="stat-box">
+        <label>Equity Stake</label>
+        <div class="val">80%</div>
+      </div>
+      <div class="stat-box">
+        <label>Primary Regulation</label>
+        <div class="val">RBI / FEMA</div>
+      </div>
+      <div class="stat-box">
+        <label>CCI Notification</label>
+        <div class="val">Required</div>
+      </div>
+      <div class="stat-box">
+        <label>Governing Law (SPA)</label>
+        <div class="val">English Law</div>
+      </div>
+    </div>
+
+    <div class="deal-structure-note">
+      <strong>Transaction Note:</strong> PayFlow Technologies holds an RBI Payment Aggregator (PA) licence and operates as an NBFC-registered digital lending platform. The acquisition of 80% equity constitutes a change of control requiring prior RBI approval under the Payment and Settlement Systems (PSS) Act, 2007 and the NBFC Master Directions. This is a critical-path regulatory item — typical timeline is 6–12 months based on fintech precedents, with complexity of the acquirer's fit-and-proper assessment being the primary variable. The transaction is structured as a share purchase (not an asset purchase) to preserve the target's existing regulatory licences, NPCI integrations, and KYC/AML accreditations, subject to regulatory consent for the change of control.
+    </div>
+  </div>
+</section>
+
+<!-- ─── LEGAL FRAMEWORK ─── -->
+<section id="legal" style="background:var(--gray-100);">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">Section 02</span>
+      <h2 class="section-title">Applicable Legal Framework</h2>
+      <div class="divider"></div>
+      <p class="section-desc">All applicable laws, regulations, and regulatory authorities identified through research for this cross-border fintech acquisition, across both Indian and English law.</p>
+    </div>
+
+    <div class="law-grid">
+      <!-- INDIAN CORPORATE -->
+      <div class="law-group">
+        <div class="law-group-header"><span class="flag">🇮🇳</span> Indian Corporate Law</div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Companies Act, 2013</div>
+            <div class="law-desc">Governs incorporation, corporate governance, share transfers, board and shareholder approvals, and director duties. Sections 230–234 govern amalgamations. ROC filings required.</div>
+            <span class="law-tag tag-critical">Critical Path</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Competition Act, 2002 (amended 2023)</div>
+            <div class="law-desc">CCI Combination notification mandatory if combined assets or turnover exceed statutory thresholds. The 2023 amendment introduced deal value thresholds and reduced review timelines to 30 working days.</div>
+            <span class="law-tag tag-critical">Critical Path</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Income Tax Act, 1961</div>
+            <div class="law-desc">Capital gains tax on transfer of Indian shares to a non-resident. India-UK DTAA provisions and treaty relief applicable. Withholding tax obligations on consideration. Retrospective tax provisions removed post-2021.</div>
+            <span class="law-tag tag-key">Key Item</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Indian Stamp Act, 1899 / State Stamp Acts</div>
+            <div class="law-desc">Stamp duty applicable on the Share Purchase Agreement and share transfer forms in Maharashtra. Rate varies — must be confirmed with local counsel.</div>
+            <span class="law-tag tag-key">Key Item</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Insolvency and Bankruptcy Code, 2016</div>
+            <div class="law-desc">Due diligence must confirm no CIRP proceedings and no pending insolvency applications against the target. IBC claims survive a share purchase.</div>
+            <span class="law-tag tag-important">Review Required</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- INDIAN FOREX & FDI -->
+      <div class="law-group">
+        <div class="law-group-header"><span class="flag">🇮🇳</span> Foreign Exchange &amp; FDI</div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">FEMA, 1999 + NDI Rules, 2019</div>
+            <div class="law-desc">Cornerstone of India's cross-border M&A framework. Governs FDI inflows, pricing guidelines (FCTRS for share transfers), and FIRMS portal reporting. Compliance with Consolidated FDI Policy essential. Indemnity by seller capped at 25% of consideration for 18 months.</div>
+            <span class="law-tag tag-critical">Critical Path</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">FEMA Cross-Border Merger Regulations, 2018</div>
+            <div class="law-desc">Applicable for any structural cross-border merger element. RBI approval required on the FIRMS portal. Mandatory valuation certificate from SEBI-registered merchant banker.</div>
+            <span class="law-tag tag-key">Key Item</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Consolidated FDI Policy, 2020</div>
+            <div class="law-desc">Fintech/payment aggregators classified as "financial services" — 100% FDI permitted under automatic route subject to RBI sectoral approvals. No government approval required for UK investors (not a land border country).</div>
+            <span class="law-tag tag-important">Review Required</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">India–UK Double Taxation Avoidance Agreement</div>
+            <div class="law-desc">Treaty relief to prevent double taxation on capital gains and dividends. Post-2021 retrospective tax provisions removal makes treaty relief more predictable for UK investors. Essential for tax structuring.</div>
+            <span class="law-tag tag-key">Key Item</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">OECD Pillar Two (15% Global Minimum Tax)</div>
+            <div class="law-desc">Applicable to Apex Capital if consolidated revenue exceeds EUR 750M threshold. India has not yet enacted Pillar Two legislation but the UK has. Cross-border tax modelling required for combined group.</div>
+            <span class="law-tag tag-important">Review Required</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- INDIAN FINTECH REGULATORY -->
+      <div class="law-group">
+        <div class="law-group-header"><span class="flag">🇮🇳</span> Indian Fintech &amp; Financial Services Regulation</div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Payment and Settlement Systems (PSS) Act, 2007</div>
+            <div class="law-desc">Governs payment aggregators. PayFlow's PA licence is issued under this Act by RBI. Change of control requires prior RBI approval — a critical-path item with a typical timeline of 6–12 months per fintech precedents. Licence not automatically transferable.</div>
+            <span class="law-tag tag-critical">Critical Path</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">RBI Act, 1934 + NBFC Master Directions</div>
+            <div class="law-desc">PayFlow's NBFC registration requires RBI approval for ownership change. "Fit and proper" criteria must be satisfied by Apex Capital. Scale-based regulatory framework (SBR) applies to NBFCs — compliance with governance and disclosure norms required.</div>
+            <span class="law-tag tag-critical">Critical Path</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">RBI Guidelines on Payment Aggregators, 2020</div>
+            <div class="law-desc">PA-specific compliance including merchant onboarding, escrow account requirements, net worth thresholds (INR 25 Crore minimum), and KYC/AML obligations for both the PA and its merchants.</div>
+            <span class="law-tag tag-critical">Critical Path</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">RBI Digital Lending Directions, 2025</div>
+            <div class="law-desc">Governs PayFlow's digital lending vertical. Requirements include fair practices code, Loan Service Provider (LSP) framework compliance, prohibition on first-loan default guarantee structures, and borrower consent architecture.</div>
+            <span class="law-tag tag-key">Key Item</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">KYC Master Directions, 2016 (as amended)</div>
+            <div class="law-desc">CDD/EDD and KYC/KYTP requirements for all customers. NPCI certification and compliance obligations. AML/CFT programme requirements under PMLA. Due diligence must verify KYC framework quality.</div>
+            <span class="law-tag tag-key">Key Item</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- DATA, AML & CONSUMER -->
+      <div class="law-group">
+        <div class="law-group-header"><span class="flag">🇮🇳</span> Data, AML, Labour &amp; Consumer Law</div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Digital Personal Data Protection Act, 2023</div>
+            <div class="law-desc">Governs processing of digital personal data in India. The DPDP Rules were notified in November 2025, bringing the full enforcement framework into effect. Obligations include consent architecture, data fiduciary duties, data localisation for payment operators, and breach notification. Entities are now expected to be compliant — pre-commencement gaps assessed in due diligence carry enforcement risk.</div>
+            <span class="law-tag tag-critical">Critical Path</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Prevention of Money Laundering Act (PMLA), 2002</div>
+            <div class="law-desc">PayFlow as a payment aggregator is a "reporting entity" under PMLA. STR/CTR obligations, AML programme requirements, FIU-IND reporting, and record-keeping obligations must be verified in due diligence. Non-compliance carries criminal liability.</div>
+            <span class="law-tag tag-critical">Critical Path</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Information Technology Act, 2000 + SPDI Rules, 2011</div>
+            <div class="law-desc">SPDI Rules now apply as legacy framework to pre-DPDP data collected before the DPDP Rules were notified in November 2025. Post-notification, the DPDP Act governs all new data processing. SPDI Rules remain relevant for due diligence of historical data practices, cybersecurity obligations, and breach liability for pre-commencement conduct.</div>
+            <span class="law-tag tag-key">Key Item</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Consumer Protection Act, 2019</div>
+            <div class="law-desc">PayFlow as a digital service provider is subject to consumer protection obligations. Dispute resolution, advertising standards, and unfair trade practice provisions apply. Pending consumer complaints constitute a red flag.</div>
+            <span class="law-tag tag-important">Review Required</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Prevention of Corruption Act, 1988 (India) + UK Bribery Act, 2010</div>
+            <div class="law-desc">Both statutes have extraterritorial reach and apply to this transaction. Anti-corruption due diligence including third-party agent review and government relationship mapping is mandatory for UK acquirors.</div>
+            <span class="law-tag tag-critical">Critical Path</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- UK LAW -->
+      <div class="law-group">
+        <div class="law-group-header"><span class="flag">🇬🇧</span> English &amp; UK Law</div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Companies Act, 2006 (England &amp; Wales)</div>
+            <div class="law-desc">Governs Apex Capital LLP's corporate authorisations for the acquisition. Board approvals, constitutional authority to invest, and LLP deed review required before signing the SPA.</div>
+            <span class="law-tag tag-key">Key Item</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Financial Services &amp; Markets Act (FSMA), 2000</div>
+            <div class="law-desc">FCA authorisation requirements for Apex Capital's investment management activities. Review whether the acquisition constitutes a "change of control" requiring FCA notification and approval in respect of Apex's regulated activities.</div>
+            <span class="law-tag tag-key">Key Item</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">National Security and Investment (NSI) Act, 2021</div>
+            <div class="law-desc">Mandatory notification to the UK Investment Security Unit if the target qualifies as a "sensitive sector" entity. Financial services and data infrastructure are designated sectors. Assessment required even for transactions outside the UK.</div>
+            <span class="law-tag tag-important">Review Required</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">UK GDPR / Data Protection Act, 2018</div>
+            <div class="law-desc">Applies to Apex Capital's processing of personal data post-acquisition, including employee data from the target. Cross-border data transfer mechanisms (SCCs or adequacy) required for UK-India data flows.</div>
+            <span class="law-tag tag-key">Key Item</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Competition and Markets Authority (CMA) Merger Control</div>
+            <div class="law-desc">Voluntary jurisdiction but CMA may call in the transaction if either party has UK turnover or share of supply above thresholds. Assess whether PayFlow has UK customer presence or cross-border payment volumes involving UK parties.</div>
+            <span class="law-tag tag-important">Review Required</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTELLECTUAL PROPERTY & EMPLOYMENT -->
+      <div class="law-group">
+        <div class="law-group-header"><span class="flag">🌐</span> Intellectual Property, Employment &amp; Contract Law</div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Patents Act, 1970 &amp; Information Technology Act, 2000 (India)</div>
+            <div class="law-desc">Ownership and assignment of PayFlow's proprietary technology, software, and algorithms must be verified. Ensure all IP is held by the target entity and not by founders personally.</div>
+            <span class="law-tag tag-critical">Critical Path</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Trademarks Act, 1999 (India)</div>
+            <div class="law-desc">Review all trademark registrations for the "PayFlow" brand and associated marks. Identify any trademark disputes, pending oppositions, or third-party claims.</div>
+            <span class="law-tag tag-key">Key Item</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Industrial Disputes Act, 1947 + Labour Codes</div>
+            <div class="law-desc">Employee consultation obligations, change of ownership provisions, and the four new Labour Codes (Wages; Industrial Relations; Social Security; Occupational Safety) applicable. Headcount thresholds and notice requirements must be verified.</div>
+            <span class="law-tag tag-important">Review Required</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Indian Contract Act, 1872</div>
+            <div class="law-desc">Governs enforceability of key commercial agreements (merchant agreements, technology vendor contracts, employment contracts). Review for change of control provisions and consent requirements.</div>
+            <span class="law-tag tag-key">Key Item</span>
+          </div>
+        </div>
+        <div class="law-item">
+          <div class="law-dot"></div>
+          <div>
+            <div class="law-name">Specific Relief Act, 1963 + Arbitration &amp; Conciliation Act, 1996</div>
+            <div class="law-desc">Review of dispute resolution clauses in key contracts. Confirm arbitration seat and governing law. Post-2021 amendments to the Arbitration Act introduced a default Indian courts timeline — London arbitration seat recommended in SPA.</div>
+            <span class="law-tag tag-important">Review Required</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── DUE DILIGENCE INDEX ─── -->
+<section id="diligence">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">Section 03</span>
+      <h2 class="section-title">Due Diligence Document Index</h2>
+      <div class="divider"></div>
+      <p class="section-desc">Structured index of documents received, reviewed, and cleared across four workstreams. Status is tracked across four stages.</p>
+    </div>
+
+    <div class="dd-summary-row">
+      <div class="dd-stat"><div class="num">34</div><div class="lbl">Total Documents</div></div>
+      <div class="dd-stat"><div class="num">14</div><div class="lbl" style="color:var(--green);">Cleared</div></div>
+      <div class="dd-stat"><div class="num">10</div><div class="lbl" style="color:var(--amber);">Under Review</div></div>
+      <div class="dd-stat"><div class="num">7</div><div class="lbl" style="color:var(--navy);">Received</div></div>
+      <div class="dd-stat red"><div class="num">3</div><div class="lbl">Red Flags</div></div>
+      <div class="dd-stat"><div class="num">41%</div><div class="lbl" style="color:var(--green);">Fully Cleared · Balance Progressing</div></div>
+    </div>
+
+    <!-- WORKSTREAM 1: CORPORATE -->
+    <div class="dd-workstream">
+      <div class="dd-ws-header">
+        Corporate &amp; Governance
+        <span class="dd-ws-count">9 Documents</span>
+      </div>
+      <table class="dd-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Document</th>
+            <th>Requested From</th>
+            <th>Received</th>
+            <th>Status</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>C-01</td>
+            <td>Certificate of Incorporation &amp; COI for name change</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>Registered address confirmed. CIN verified with MCA21.</td>
+          </tr>
+          <tr>
+            <td>C-02</td>
+            <td>Memorandum and Articles of Association (current)</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-redflag">Red Flag</span></td>
+            <td>AOA contains pre-emption rights — existing shareholders have ROFO on any share transfer. Consent required before closing. <em>See Red Flag 01.</em></td>
+          </tr>
+          <tr>
+            <td>C-03</td>
+            <td>Shareholders' Agreement (all versions)</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-review">Under Review</span></td>
+            <td>Contains drag-along and tag-along provisions. Reviewing interaction with 80% acquisition structure.</td>
+          </tr>
+          <tr>
+            <td>C-04</td>
+            <td>Board and Shareholder Resolutions (last 3 years)</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>No material issues identified. Board composition confirmed compliant with Companies Act, 2013.</td>
+          </tr>
+          <tr>
+            <td>C-05</td>
+            <td>Cap Table (fully diluted) &amp; ESOP Schedule</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-review">Under Review</span></td>
+            <td>ESOP pool of 8% outstanding. Acceleration provisions on change of control being reviewed. Interaction with deal pricing noted.</td>
+          </tr>
+          <tr>
+            <td>C-06</td>
+            <td>Statutory Registers (Members, Directors, Charges)</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>Registers up to date. No undisclosed charges on MCA21 register.</td>
+          </tr>
+          <tr>
+            <td>C-07</td>
+            <td>ROC Filings — last 3 financial years</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>All annual returns and financial statements filed on time.</td>
+          </tr>
+          <tr>
+            <td>C-08</td>
+            <td>List of Subsidiaries and Associated Entities</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>One wholly-owned subsidiary — PayFlow Lanka (Pvt.) Ltd. Review of Sri Lankan regulatory implications ongoing.</td>
+          </tr>
+          <tr>
+            <td>C-09</td>
+            <td>Directors' Disclosure of Interest (Section 184)</td>
+            <td>Target Company</td>
+            <td>Partial</td>
+            <td><span class="status-badge status-pending">Pending</span></td>
+            <td>Two director disclosures outstanding. Chasing target's Company Secretary.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- WORKSTREAM 2: REGULATORY -->
+    <div class="dd-workstream">
+      <div class="dd-ws-header">
+        Regulatory &amp; Licensing
+        <span class="dd-ws-count">9 Documents</span>
+      </div>
+      <table class="dd-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Document</th>
+            <th>Requested From</th>
+            <th>Received</th>
+            <th>Status</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>R-01</td>
+            <td>RBI Payment Aggregator (PA) Licence</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-redflag">Red Flag</span></td>
+            <td>PA licence valid but change of control requires prior RBI approval under PSS Act, 2007. Typical timeline 6–12 months per fintech precedents. Critical-path item. <em>See Red Flag 02.</em></td>
+          </tr>
+          <tr>
+            <td>R-02</td>
+            <td>NBFC Registration Certificate</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-review">Under Review</span></td>
+            <td>NBFC-ICC category. "Fit and proper" approval required from RBI for Apex Capital. Reviewing NBFC Master Directions compliance.</td>
+          </tr>
+          <tr>
+            <td>R-03</td>
+            <td>RBI Inspection Reports (last 2 cycles)</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>No major regulatory observations raised. Minor deficiency in AML transaction monitoring noted — remediated per target.</td>
+          </tr>
+          <tr>
+            <td>R-04</td>
+            <td>CCI Merger Control Assessment</td>
+            <td>Legal Counsel</td>
+            <td>✓</td>
+            <td><span class="status-badge status-review">Under Review</span></td>
+            <td>Combined turnover analysis ongoing. Deal value INR 850 Crore — deal value threshold assessment required under 2023 amendments to Competition Act.</td>
+          </tr>
+          <tr>
+            <td>R-05</td>
+            <td>FEMA / FDI Compliance Certificates</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>All previous FDI rounds properly reported on FIRMS portal. FCTRS forms filed. No historical FEMA violations identified.</td>
+          </tr>
+          <tr>
+            <td>R-06</td>
+            <td>NPCI Integration Documentation</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>UPI certification current. Volume cap at 18% (below 30% NPCI threshold). No pending certification renewals.</td>
+          </tr>
+          <tr>
+            <td>R-07</td>
+            <td>FIU-IND Registration and STR Filing History</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>FIU-IND registered. STR filing history reviewed — filings consistent with transaction volumes. No regulatory actions outstanding.</td>
+          </tr>
+          <tr>
+            <td>R-08</td>
+            <td>DPDP Act 2023 Compliance Readiness Assessment</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-redflag">Red Flag</span></td>
+            <td>Consent management architecture not fully DPDP-compliant. Data localisation for payment data confirmed. Cross-border data transfer to Sri Lankan subsidiary raises concerns. <em>See Red Flag 03.</em></td>
+          </tr>
+          <tr>
+            <td>R-09</td>
+            <td>Anti-Corruption / UK Bribery Act Due Diligence</td>
+            <td>Target Company</td>
+            <td>Partial</td>
+            <td><span class="status-badge status-pending">Pending</span></td>
+            <td>Third-party agent register requested. Government relationship mapping outstanding.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- WORKSTREAM 3: IP -->
+    <div class="dd-workstream">
+      <div class="dd-ws-header">
+        Intellectual Property &amp; Technology
+        <span class="dd-ws-count">7 Documents</span>
+      </div>
+      <table class="dd-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Document</th>
+            <th>Requested From</th>
+            <th>Received</th>
+            <th>Status</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>IP-01</td>
+            <td>IP Ownership Register (Patents, Trademarks, Software)</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-review">Under Review</span></td>
+            <td>Core payment technology listed in target's name. Two patents pending. Trademark "PayFlow" registered in Class 36 in India. Reviewing founder assignment agreements.</td>
+          </tr>
+          <tr>
+            <td>IP-02</td>
+            <td>Founder IP Assignment Agreements</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>All IP properly assigned from founders to the company on incorporation. No residual founder IP claims identified.</td>
+          </tr>
+          <tr>
+            <td>IP-03</td>
+            <td>Software Licensing Agreements (Third-Party)</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-review">Under Review</span></td>
+            <td>AWS, Stripe API, and Twilio agreements contain change of control provisions. Consent to assignment being confirmed with counterparties.</td>
+          </tr>
+          <tr>
+            <td>IP-04</td>
+            <td>Data Processing Agreements (Key Partners)</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>DPAs with key banking partners reviewed. Standard form DPAs compliant with IT Act SPDI Rules (legacy). DPDP alignment required for new data processing post-November 2025 rules.</td>
+          </tr>
+          <tr>
+            <td>IP-05</td>
+            <td>Cybersecurity Audit Report (most recent)</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>External cybersecurity audit conducted March 2026. No critical vulnerabilities outstanding. ISO 27001 certification current.</td>
+          </tr>
+          <tr>
+            <td>IP-06</td>
+            <td>Employee Invention Agreements</td>
+            <td>Target Company</td>
+            <td>Partial</td>
+            <td><span class="status-badge status-pending">Pending</span></td>
+            <td>12 of 340 employees have not signed invention assignment clauses. Target remedying before closing.</td>
+          </tr>
+          <tr>
+            <td>IP-07</td>
+            <td>Open Source Software Inventory</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>GPL-licensed code components identified and ring-fenced. No copyleft contamination of proprietary codebase.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- WORKSTREAM 4: COMMERCIAL -->
+    <div class="dd-workstream">
+      <div class="dd-ws-header">
+        Commercial Contracts &amp; Employment
+        <span class="dd-ws-count">9 Documents</span>
+      </div>
+      <table class="dd-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Document</th>
+            <th>Requested From</th>
+            <th>Received</th>
+            <th>Status</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>X-01</td>
+            <td>Top 10 Merchant Agreements</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>Standard form merchant agreements. Two agreements contain change of control consent requirements — flagged for pre-closing waiver.</td>
+          </tr>
+          <tr>
+            <td>X-02</td>
+            <td>Banking Partner Framework Agreements</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>Nodal account arrangements with HDFC Bank and ICICI Bank reviewed. Change of control provisions — bank consent to be obtained.</td>
+          </tr>
+          <tr>
+            <td>X-03</td>
+            <td>Master Service Agreements (Key Vendors)</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-review">Under Review</span></td>
+            <td>Cloud infrastructure MSA with AWS (4-year term, INR 12 Cr annual) contains change of control termination right. Reviewing notification versus consent requirement.</td>
+          </tr>
+          <tr>
+            <td>X-04</td>
+            <td>Employment Contracts — Key Management Personnel</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-review">Under Review</span></td>
+            <td>CEO and CTO employment contracts contain change of control good leaver provisions. Retention package to be negotiated.</td>
+          </tr>
+          <tr>
+            <td>X-05</td>
+            <td>Non-Disclosure and Non-Compete Agreements (Founders)</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>Founder NDA and non-compete reviewed. Non-compete clause valid under Indian law — 18-month post-exit restriction enforceable.</td>
+          </tr>
+          <tr>
+            <td>X-06</td>
+            <td>Pending Litigation Schedule</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>Two minor consumer disputes pending before NCDRC. Aggregate exposure INR 8.5 Lakh. Covered by target's general indemnity.</td>
+          </tr>
+          <tr>
+            <td>X-07</td>
+            <td>Loan Agreements &amp; Charge Registers</td>
+            <td>Target Company / MCA</td>
+            <td>✓</td>
+            <td><span class="status-badge status-cleared">Cleared</span></td>
+            <td>One term loan from HDFC Bank (INR 50 Cr, floating rate). Charge registered with ROC. Prepayment option — Apex to decide whether to refinance at closing.</td>
+          </tr>
+          <tr>
+            <td>X-08</td>
+            <td>ESOP Plan Document and Grant Agreements</td>
+            <td>Target Company</td>
+            <td>✓</td>
+            <td><span class="status-badge status-review">Under Review</span></td>
+            <td>ESOP pool of 8%. Acceleration provisions on change of control reviewed — full acceleration on closing if not addressed. Pricing impact being modelled.</td>
+          </tr>
+          <tr>
+            <td>X-09</td>
+            <td>Insurance Policies (Directors &amp; Officers, Cyber, PI)</td>
+            <td>Target Company</td>
+            <td>Partial</td>
+            <td><span class="status-badge status-pending">Pending</span></td>
+            <td>D&amp;O policy confirmed. Cyber insurance policy requested but not received. Representations warranty insurance (W&amp;I) being explored by Apex.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ─── RED FLAGS ─── -->
+<section id="redflags" style="background:var(--gray-100);">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">Section 04</span>
+      <h2 class="section-title">Red Flag Summary</h2>
+      <div class="divider"></div>
+      <p class="section-desc">Three material issues identified during due diligence requiring immediate attention and resolution before closing.</p>
+    </div>
+    <div class="redflag-grid">
+      <div class="redflag-card">
+        <div class="rf-number">Red Flag 01 — Corporate <span style="background:#fee2e2;color:#b91c1c;padding:0.15rem 0.5rem;border-radius:2px;font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-left:0.5rem;">RED — Must Resolve Pre-Signing</span></div>
+        <div class="rf-title">Pre-emption Rights in AOA — Blocked Share Transfer</div>
+        <div class="rf-desc">PayFlow's Articles of Association (C-02) contain pre-emption rights granting existing shareholders a Right of First Offer (ROFO) on any share transfer. The 80% share purchase by Apex Capital will trigger these provisions. Without shareholder consent or waiver, the transfer cannot be completed. This is a structural blocker on closing. <strong>Probability of being unresolved at signing: High if not addressed immediately. Impact: Transaction cannot close without resolution.</strong></div>
+        <div class="rf-rec">
+          <strong>Recommendation</strong>
+          Obtain written waiver of pre-emption rights from all shareholders prior to signing the SPA. Alternatively, amend the AOA by special resolution before closing. Include a condition precedent in the SPA requiring delivery of the waiver before funds are released. This must be a condition to closing, not a post-closing undertaking.
+        </div>
+      </div>
+      <div class="redflag-card">
+        <div class="rf-number">Red Flag 02 — Regulatory <span style="background:#fef9c3;color:#92400e;padding:0.15rem 0.5rem;border-radius:2px;font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-left:0.5rem;">AMBER — High Probability / Critical Impact</span></div>
+        <div class="rf-title">RBI Approval Required for PA Licence and NBFC Change of Control</div>
+        <div class="rf-desc">PayFlow's Payment Aggregator licence under the PSS Act, 2007 is non-transferable without prior RBI approval. The change of control triggered by Apex's acquisition requires prior written consent from the RBI. Based on fintech precedents, the approval process typically takes 6–12 months, with complexity of the acquirer's fit-and-proper assessment being the primary variable — and RBI has in a minority of cases declined applications. The RBI process involves: (i) filing on the FIRMS portal with full acquirer disclosure; (ii) submission of fit-and-proper documents for all significant shareholders and directors of Apex Capital; (iii) mandatory public notice requirement of 30 days before RBI processes the change of control; and (iv) a separate NBFC ownership change application. RBI denial risk is estimated at 20–25% based on published fintech precedents, primarily driven by concerns about foreign control of payment infrastructure.</div>
+        <div class="rf-rec">
+          <strong>Recommendation</strong>
+          Structure the SPA to make both RBI approvals (PA licence change of control and NBFC ownership change) conditions precedent to closing. File the FIRMS portal application immediately upon signing. Engage specialist Indian regulatory counsel to manage the submission. Allow a long-stop date of 15 months given the 6–12 month typical timeline. Include a termination right and break fee if RBI approval is not obtained within 12 months despite good-faith efforts. Prepare fit-and-proper documentation for Apex Capital's principals before signing to avoid delay.
+        </div>
+      </div>
+      <div class="redflag-card">
+        <div class="rf-number">Red Flag 03 — Data &amp; Privacy <span style="background:#fef9c3;color:#92400e;padding:0.15rem 0.5rem;border-radius:2px;font-size:0.68rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;margin-left:0.5rem;">AMBER — High Probability / Medium Impact</span></div>
+        <div class="rf-title">DPDP Act 2023 Non-Compliance — Consent Architecture Gap</div>
+        <div class="rf-desc">PayFlow's current consent management architecture does not fully comply with the requirements of the Digital Personal Data Protection Act, 2023. The DPDP Rules were notified in November 2025, bringing the full enforcement framework into effect — gaps in compliance now carry active regulatory enforcement risk, not merely reputational risk. Specifically, the existing user consent flows do not meet the DPDP's requirements for specific, informed, and freely given consent at the point of data collection. Additionally, the transfer of personal data to the Sri Lankan subsidiary (PayFlow Lanka) does not have an adequate data transfer mechanism in place, as the Indian government has not designated Sri Lanka as a permitted cross-border transfer destination. Regulators are now expected to investigate and penalise non-compliant entities.</div>
+        <div class="rf-rec">
+          <strong>Recommendation</strong>
+          Require target to remediate the consent architecture before closing, or make this a post-closing obligation with a 90-day timeline and escrow holdback. Pause data transfers to PayFlow Lanka until a compliant data transfer mechanism is established. Include representations and warranties in the SPA covering DPDP Act compliance and an indemnity for regulatory penalties arising from pre-closing non-compliance. Engage a data protection specialist to conduct a DPDP gap assessment as part of closing conditions.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── KEY TERMS SUMMARY ─── -->
+<section id="keyterms">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">Section 05</span>
+      <h2 class="section-title">Key Terms Summary</h2>
+      <div class="divider"></div>
+      <p class="section-desc">Critical provisions extracted and summarised from three principal transaction agreements reviewed during due diligence.</p>
+    </div>
+
+    <div class="agreement-tabs">
+      <button class="tab-btn active" onclick="showTab('spa')">Share Purchase Agreement</button>
+      <button class="tab-btn" onclick="showTab('dpa')">Data Processing Agreement</button>
+      <button class="tab-btn" onclick="showTab('cl')">Commercial Licence Agreement</button>
+    </div>
+
+    <!-- SPA -->
+    <div id="tab-spa" class="tab-panel active">
+      <div class="agreement-header">
+        <div>
+          <h3>Share Purchase Agreement</h3>
+          <p>Apex Capital Partners LLP (Buyer) · Founding Shareholders (Sellers) · PayFlow Technologies Pvt. Ltd. (Target)</p>
+        </div>
+        <span class="agreement-badge">Governing Law: English</span>
+      </div>
+      <div class="terms-grid">
+        <div class="term-row">
+          <div class="term-label">Parties</div>
+          <div class="term-value">Buyer: Apex Capital Partners LLP, registered in England and Wales. Sellers: Mr. Rohit Mehta and Ms. Priya Sharma (founding shareholders), collectively selling 80% of the issued share capital of PayFlow Technologies Private Limited.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Transaction</div>
+          <div class="term-value">Share purchase of 80% of the fully diluted equity share capital of PayFlow Technologies Pvt. Ltd., for a total consideration of INR 850,00,00,000 (INR 850 Crore), payable in cash at closing.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Conditions Precedent</div>
+          <div class="term-value highlight">
+            (i) RBI written approval for change of control of the PA Licence; (ii) RBI "fit and proper" approval for Apex Capital under the NBFC Master Directions; (iii) CCI approval or expiry of standstill period without reference; (iv) waiver of pre-emption rights by all shareholders; (v) no material adverse change having occurred; (vi) Seller representations and warranties true and accurate at closing.
+            <span class="inline-tag">Critical Path</span>
+          </div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Long-Stop Date</div>
+          <div class="term-value">15 months from the date of signing of the SPA, reflecting the 6–12 month typical RBI approval timeline with adequate buffer. One 3-month extension by mutual consent if RBI regulatory approvals are pending but actively being pursued in good faith. Includes a termination right and break fee if RBI approval is not obtained within 12 months despite good-faith efforts.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Representations &amp; Warranties</div>
+          <div class="term-value">Seller R&amp;Ws cover: corporate authority; accuracy of financial statements; completeness of disclosed liabilities; ownership of IP and technology; regulatory compliance (including RBI/FEMA/PMLA); data protection compliance; material contracts; employment matters; tax compliance; and absence of undisclosed litigation. Pro-sandbagging approach: pre-closing knowledge does not bar Buyer indemnity claims.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Indemnities</div>
+          <div class="term-value">Sellers provide full indemnity for (i) pre-closing PMLA/AML breaches; (ii) DPDP Act non-compliance; (iii) pre-closing tax liabilities; and (iv) consequences of any regulatory action arising from pre-closing conduct. Seller indemnity capped at 25% of total consideration in accordance with FEMA NDI Rules, 2019. Survival period: 18 months from closing, except for fundamental warranties (fraud, title, authority) which are unlimited.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Material Adverse Change</div>
+          <div class="term-value">MAC defined as any event or circumstance that has or would reasonably be expected to have a materially adverse effect on the business, operations, or financial condition of the Target, excluding: general market conditions, regulatory changes affecting the industry generally, or the announcement of the transaction itself.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Governing Law &amp; Dispute Resolution</div>
+          <div class="term-value">English law governs the SPA. Disputes to be resolved by arbitration under the LCIA Rules, with London as the seat of arbitration and English as the language of proceedings.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Post-Closing Obligations</div>
+          <div class="term-value">Sellers and Target must: (i) remediate DPDP Act consent architecture within 90 days of closing; (ii) obtain third-party consents for change of control within 60 days; (iii) assist Buyer with RBI reporting obligations on FIRMS portal; and (iv) procure D&amp;O insurance run-off cover for Sellers for 3 years post-closing.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DPA -->
+    <div id="tab-dpa" class="tab-panel">
+      <div class="agreement-header">
+        <div>
+          <h3>Data Processing Agreement</h3>
+          <p>PayFlow Technologies Pvt. Ltd. (Data Fiduciary / Controller) · SecureKYC Solutions Ltd. (Data Processor)</p>
+        </div>
+        <span class="agreement-badge">Governing Law: Indian</span>
+      </div>
+      <div class="terms-grid">
+        <div class="term-row">
+          <div class="term-label">Parties &amp; Roles</div>
+          <div class="term-value">PayFlow Technologies acts as Data Fiduciary under the DPDP Act, 2023 and Controller under the IT Act SPDI Rules. SecureKYC Solutions Ltd. acts as Data Processor, processing KYC and identity verification data on behalf of PayFlow for merchant onboarding and end-user KYC/AML compliance.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Data Categories Processed</div>
+          <div class="term-value">Sensitive personal data including: Aadhaar-linked identity information; PAN details; biometric consent data; financial account information; transaction history; and device/behavioural data for fraud detection. All categories constitute "personal data" under the DPDP Act, 2023.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Processing Scope &amp; Purpose</div>
+          <div class="term-value">Processing limited to: (i) KYC verification for merchant onboarding; (ii) end-user CDD/EDD for PMLA compliance; (iii) fraud detection and AML transaction monitoring; and (iv) regulatory reporting to FIU-IND and RBI. Processor must not process data beyond the specified purposes.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Data Localisation</div>
+          <div class="term-value highlight">All payment system data and KYC data must be stored exclusively on servers located within India, in compliance with RBI's data localisation requirements for payment aggregators. Processing may occur outside India but storage must be in India. No cross-border transfer to SecureKYC's Singapore backup servers permitted.
+            <span class="inline-tag">Key Obligation</span>
+          </div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Security Standards</div>
+          <div class="term-value">Processor must maintain: ISO 27001 certification; PCI-DSS Level 1 compliance; end-to-end encryption for data in transit and at rest; role-based access controls; and regular penetration testing (minimum semi-annual). Breach notification to PayFlow within 72 hours of awareness of any personal data breach.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Sub-Processing</div>
+          <div class="term-value">Processor may not engage sub-processors without prior written consent from PayFlow. Current approved sub-processors: AWS India (hosting), DigiLocker API (Aadhaar verification via MeitY), NSDL (PAN verification). Any new sub-processor requires 30 days' prior written notice with right of objection.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Term &amp; Termination</div>
+          <div class="term-value">Initial term of 3 years with automatic 1-year renewals. Termination for cause (material breach unremedied after 30 days' notice); termination for convenience on 90 days' written notice. On termination, Processor must return or destroy all personal data within 30 days and provide written certification of deletion.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Liability &amp; Indemnity</div>
+          <div class="term-value">Processor's aggregate liability capped at 12 months' fees paid by PayFlow under the agreement. Full indemnity by Processor for data breaches caused by the Processor's negligence or wilful misconduct. Liability uncapped for breaches of data localisation obligations given regulatory exposure.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Commercial Licence -->
+    <div id="tab-cl" class="tab-panel">
+      <div class="agreement-header">
+        <div>
+          <h3>Commercial Licence Agreement</h3>
+          <p>PayFlow Technologies Pvt. Ltd. (Licensor) · FinRetail Solutions Pvt. Ltd. (Licensee)</p>
+        </div>
+        <span class="agreement-badge">Governing Law: Indian</span>
+      </div>
+      <div class="terms-grid">
+        <div class="term-row">
+          <div class="term-label">Subject Matter</div>
+          <div class="term-value">Non-exclusive, non-transferable licence granted by PayFlow to FinRetail to use PayFlow's proprietary payments API and digital lending middleware for integration into FinRetail's e-commerce platform. The licence covers the PayFlow SDK, API documentation, and associated technical tools.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Licence Scope</div>
+          <div class="term-value">Limited to: (i) integration of PayFlow's payment gateway for merchant transactions; (ii) use of the digital lending API for embedded buy-now-pay-later (BNPL) products on the FinRetail platform; and (iii) use within India only. Any use outside India or sublicensing to third parties is expressly prohibited.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Fees &amp; Revenue Share</div>
+          <div class="term-value highlight">Annual licence fee of INR 1.2 Crore plus a revenue share of 0.18% of gross transaction value processed through the API, payable quarterly in arrears. Revenue share subject to minimum quarterly guarantee of INR 25 Lakh. Fees reviewable annually with a maximum increase cap of 10% per annum.
+            <span class="inline-tag">Commercial</span>
+          </div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Change of Control</div>
+          <div class="term-value">The Licence Agreement contains a change of control clause (Clause 14.2) requiring FinRetail's prior written consent to any change of control of the Licensor (PayFlow). This provision is triggered by the proposed acquisition by Apex Capital. Pre-closing waiver must be obtained from FinRetail before the transaction can close.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">IP Ownership</div>
+          <div class="term-value">All IP rights in the licensed technology remain exclusively with PayFlow at all times. FinRetail acknowledges that use of the API does not confer any IP ownership. Any modifications or enhancements developed by FinRetail using the API vest automatically in PayFlow. Integration-specific customisations are licensed back to FinRetail on the same terms.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Confidentiality</div>
+          <div class="term-value">Mutual confidentiality obligations of 3 years post-termination. PayFlow's API documentation, technical specifications, and pricing constitute Confidential Information. FinRetail must implement reasonable security measures to protect PayFlow's technical information. Exceptions: public domain information; independently developed; legally required disclosure.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Limitation of Liability</div>
+          <div class="term-value">PayFlow's aggregate liability under the agreement capped at the total fees paid in the 12 months preceding the claim. No liability for indirect, consequential, or loss of profits damages. PayFlow expressly excludes liability for: payment processing downtime under 99.5% SLA threshold; regulatory fines imposed on FinRetail; or losses caused by FinRetail's own acts or omissions.</div>
+        </div>
+        <div class="term-row">
+          <div class="term-label">Term &amp; Termination</div>
+          <div class="term-value">Initial term of 2 years from the date of signing, with automatic renewal for further 1-year periods unless either party gives 60 days' written notice of non-renewal. PayFlow may terminate immediately on: (i) breach of IP restrictions; (ii) insolvency of FinRetail; or (iii) use of the API in a manner prohibited by RBI regulations.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── AMENDMENT TRACKER ─── -->
+<section id="amendments" style="background:var(--gray-100);">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">Section 06</span>
+      <h2 class="section-title">Agreement Amendment Tracker</h2>
+      <div class="divider"></div>
+      <p class="section-desc">Five amendments to the Share Purchase Agreement instructed by the Clifford Chance London team following due diligence findings, with original clause, amendment instruction, proposed revision, and rationale.</p>
+    </div>
+
+    <div class="amendment-note">
+      <strong>Context:</strong> Following review of the due diligence findings, the Clifford Chance London team (instructed by Apex Capital) has provided amendment instructions for five provisions of the Share Purchase Agreement. Each amendment reflects a specific risk identified in due diligence and is designed to provide additional protection for the Buyer.
+    </div>
+
+    <!-- AMENDMENT 1: LIMITATION OF LIABILITY -->
+    <div class="amendment-card">
+      <div class="amendment-card-header">
+        <h4>Clause 12.1 — Limitation of Liability (Seller Indemnity Cap)</h4>
+        <span class="amend-priority prio-high">High Priority</span>
+      </div>
+      <div class="amendment-instruction">
+        <strong>Client Instruction (Clifford Chance London):</strong> The current liability cap of 25% of consideration aligns with FEMA's maximum seller indemnity limit under the NDI Rules, 2019. However, given the DPDP and AML red flags identified in due diligence, the team instructs that specific indemnities for DPDP non-compliance and pre-closing PMLA breaches be carved out from the general cap and subject to a separate, higher limit of 50% of consideration, subject to Sellers confirming this is feasible under applicable law.
+      </div>
+      <div class="amendment-body">
+        <div class="amend-col">
+          <div class="amend-col-label"><span class="dot dot-red"></span>Original Clause</div>
+          <p>"The aggregate liability of the Sellers under this Agreement, including all indemnities and claims for breach of warranty, shall not exceed twenty-five per cent (25%) of the Total Consideration."</p>
+        </div>
+        <div class="amend-col">
+          <div class="amend-col-label"><span class="dot dot-green"></span>Proposed Revision</div>
+          <p>"The aggregate liability of the Sellers under this Agreement shall not exceed twenty-five per cent (25%) of the Total Consideration, save that claims arising from (i) breach of the Data Protection Warranties (Schedule 5) and (ii) pre-Closing PMLA Compliance Failures (as defined in Schedule 6) shall not form part of the general cap and shall instead be subject to a separate aggregate limit of fifty per cent (50%) of the Total Consideration, subject to applicable law."</p>
+        </div>
+      </div>
+      <div class="amend-rationale">
+        <strong>Rationale:</strong> Red Flag 03 identified material DPDP non-compliance and Red Flag 02 flagged a prior RBI inspection noting an AML deficiency. Separating the cap for these two categories provides targeted protection for the highest-risk areas identified in due diligence while remaining cognisant of the 25% FEMA ceiling for general indemnities.
+      </div>
+    </div>
+
+    <!-- AMENDMENT 2: GOVERNING LAW -->
+    <div class="amendment-card">
+      <div class="amendment-card-header">
+        <h4>Clause 22.1 — Governing Law and Jurisdiction</h4>
+        <span class="amend-priority prio-high">High Priority</span>
+      </div>
+      <div class="amendment-instruction">
+        <strong>Client Instruction:</strong> The current clause is silent on the seat of arbitration and the arbitration rules. The team instructs this be made explicit with London as the seat under LCIA Rules, to ensure that any arbitral award is enforceable in both England and India (India is a New York Convention signatory).
+      </div>
+      <div class="amendment-body">
+        <div class="amend-col">
+          <div class="amend-col-label"><span class="dot dot-red"></span>Original Clause</div>
+          <p>"This Agreement shall be governed by and construed in accordance with English law. Disputes arising under this Agreement shall be referred to arbitration."</p>
+        </div>
+        <div class="amend-col">
+          <div class="amend-col-label"><span class="dot dot-green"></span>Proposed Revision</div>
+          <p>"This Agreement shall be governed by and construed in accordance with English law. Any dispute arising out of or in connection with this Agreement, including any question regarding its existence, validity, or termination, shall be referred to and finally resolved by arbitration under the Rules of the London Court of International Arbitration (LCIA Rules), which Rules are deemed incorporated by reference into this clause. The seat of arbitration shall be London, England. The language of the arbitration shall be English. The arbitral tribunal shall consist of three arbitrators."</p>
+        </div>
+      </div>
+      <div class="amend-rationale">
+        <strong>Rationale:</strong> The original clause's vagueness on arbitral rules, seat, and language creates enforceability risk. An explicit LCIA London seat clause ensures the award is enforceable under both the English Arbitration Act 1996 and the Indian Arbitration and Conciliation Act, 1996 (India being a New York Convention signatory). A three-arbitrator panel is appropriate given the deal value.
+      </div>
+    </div>
+
+    <!-- AMENDMENT 3: REPRESENTATIONS & WARRANTIES — DATA PROTECTION -->
+    <div class="amendment-card">
+      <div class="amendment-card-header">
+        <h4>Clause 8.4 — Seller Representations and Warranties: Data Protection</h4>
+        <span class="amend-priority prio-high">High Priority</span>
+      </div>
+      <div class="amendment-instruction">
+        <strong>Client Instruction:</strong> Following Red Flag 03 (DPDP consent architecture gap), the data protection warranty must be strengthened to include a specific warranty on DPDP Act compliance status and cross-border transfer mechanisms, rather than the generic "applicable law compliance" warranty currently included.
+      </div>
+      <div class="amendment-body">
+        <div class="amend-col">
+          <div class="amend-col-label"><span class="dot dot-red"></span>Original Clause</div>
+          <p>"The Target has complied in all material respects with all applicable data protection and privacy laws in connection with the conduct of its business."</p>
+        </div>
+        <div class="amend-col">
+          <div class="amend-col-label"><span class="dot dot-green"></span>Proposed Revision</div>
+          <p>"The Target has complied in all material respects with all applicable data protection and privacy laws, including the Information Technology (Amendment) Act 2008 and the SPDI Rules 2011. The Target has taken all reasonably practicable steps to prepare for compliance with the Digital Personal Data Protection Act, 2023 (DPDP Act). All cross-border transfers of personal data, including transfers to the Target's subsidiary PayFlow Lanka (Pvt.) Ltd., are conducted pursuant to a lawful data transfer mechanism. Full details of the Target's DPDP readiness status are set out in the Data Protection Disclosure Letter (Annex D)."</p>
+        </div>
+      </div>
+      <div class="amend-rationale">
+        <strong>Rationale:</strong> The original generic warranty would not capture the specific DPDP non-compliance identified in due diligence. The revised warranty, read with the Data Protection Disclosure Letter, ensures the Sellers make an informed and specific disclosure of the known DPDP gaps, which can then be addressed through the targeted indemnity added under Clause 12.1.
+      </div>
+    </div>
+
+    <!-- AMENDMENT 4: CONFIDENTIALITY -->
+    <div class="amendment-card">
+      <div class="amendment-card-header">
+        <h4>Clause 17.1 — Confidentiality</h4>
+        <span class="amend-priority prio-medium">Medium Priority</span>
+      </div>
+      <div class="amendment-instruction">
+        <strong>Client Instruction:</strong> The current confidentiality clause does not address the parties' obligations in the event the transaction is terminated before closing (e.g., if RBI approval is refused). The team instructs a survival provision be added to ensure Sellers cannot disclose Apex Capital's acquisition strategy if the deal falls through.
+      </div>
+      <div class="amendment-body">
+        <div class="amend-col">
+          <div class="amend-col-label"><span class="dot dot-red"></span>Original Clause</div>
+          <p>"Each party agrees to keep confidential all information received from the other party in connection with this Agreement and not to disclose such information to any third party without prior written consent."</p>
+        </div>
+        <div class="amend-col">
+          <div class="amend-col-label"><span class="dot dot-green"></span>Proposed Revision</div>
+          <p>"Each party agrees to keep confidential all Confidential Information received from the other party in connection with this Agreement and shall not disclose such information to any third party without prior written consent. This obligation of confidentiality shall survive the termination or expiry of this Agreement for a period of three (3) years. For the avoidance of doubt, in the event this Agreement is terminated prior to Closing for any reason, including non-satisfaction of the Conditions Precedent, the obligations of this Clause 17.1 shall continue to bind all parties for the full three-year survival period."</p>
+        </div>
+      </div>
+      <div class="amend-rationale">
+        <strong>Rationale:</strong> Given the significant RBI approval risk identified (Red Flag 02) and the possibility the transaction may not close, it is important to protect Apex Capital's acquisition strategy and due diligence findings from disclosure if the deal fails. The 3-year post-termination survival period is market standard for M&A transactions of this type.
+      </div>
+    </div>
+
+    <!-- AMENDMENT 5: MATERIAL ADVERSE CHANGE -->
+    <div class="amendment-card">
+      <div class="amendment-card-header">
+        <h4>Clause 5.3 — Material Adverse Change (MAC) Definition</h4>
+        <span class="amend-priority prio-medium">Medium Priority</span>
+      </div>
+      <div class="amendment-instruction">
+        <strong>Client Instruction:</strong> The MAC definition currently excludes "regulatory changes affecting the industry generally" as a MAC trigger. Given the high regulatory change risk in India's fintech sector (RBI's rapidly evolving PA/NBFC framework), the team instructs this exclusion be narrowed to exclude only regulatory changes affecting all payment aggregators proportionately, but to preserve MAC protection for regulatory changes specifically targeting PayFlow or the digital lending sector.
+      </div>
+      <div class="amendment-body">
+        <div class="amend-col">
+          <div class="amend-col-label"><span class="dot dot-red"></span>Original Clause</div>
+          <p>"Material Adverse Change excludes any effect resulting from: (a) general economic or market conditions; (b) regulatory changes affecting the industry generally; or (c) the announcement of this transaction."</p>
+        </div>
+        <div class="amend-col">
+          <div class="amend-col-label"><span class="dot dot-green"></span>Proposed Revision</div>
+          <p>"Material Adverse Change excludes any effect resulting from: (a) general economic or market conditions not disproportionately affecting the Target; (b) regulatory changes of general application affecting all payment aggregators or NBFCs registered in India proportionately and without disproportionate impact on the Target, provided that regulatory changes specifically targeting or disproportionately affecting the Target, the digital lending sector, or payment aggregators with revenue above a threshold applicable to the Target shall not be excluded; or (c) the announcement of this transaction."</p>
+        </div>
+      </div>
+      <div class="amend-rationale">
+        <strong>Rationale:</strong> India's RBI has historically issued targeted regulatory directions at specific fintech categories (e.g., the 2023 BNPL restrictions, the 2022 NBFC regulatory framework). The original broad exclusion would prevent Apex invoking MAC even if a targeted regulatory change materially impaired PayFlow's business model before closing. The revised definition provides proportionate protection while preserving market-standard MAC exclusions.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── METHODOLOGY ─── -->
+<section id="methodology">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-number">Section 07</span>
+      <h2 class="section-title">Research Methodology &amp; Sources</h2>
+      <div class="divider"></div>
+      <p class="section-desc">Approach and primary sources used to research the applicable legal framework and transaction structure for this portfolio project.</p>
+    </div>
+
+    <div class="method-grid">
+      <div class="method-card">
+        <div class="method-icon">📋</div>
+        <div class="method-title">Primary Legislation Research</div>
+        <div class="method-desc">All applicable Indian and English statutes researched using the official legislation text including the Companies Act 2013, FEMA 1999, PSS Act 2007, DPDP Act 2023, PMLA 2002, Competition Act 2002, and the UK Companies Act 2006, FSMA 2000, and UK Bribery Act 2010.</div>
+      </div>
+      <div class="method-card">
+        <div class="method-icon">🏦</div>
+        <div class="method-title">RBI Regulatory Framework</div>
+        <div class="method-desc">RBI Master Circulars, Master Directions, and regulatory guidelines researched through rbi.org.in, including the PA/PG Guidelines 2020, NBFC Master Directions, KYC Master Directions 2016, and Digital Lending Directions 2025.</div>
+      </div>
+      <div class="method-card">
+        <div class="method-icon">⚖️</div>
+        <div class="method-title">Cross-Border M&A Practice</div>
+        <div class="method-desc">Transaction structuring based on published guidance from Global Legal Insights (M&A 2025), Chambers and Partners India M&A Guide 2025, Lexology cross-border fintech M&A analysis, and Acclime India M&A framework analysis.</div>
+      </div>
+      <div class="method-card">
+        <div class="method-icon">🔒</div>
+        <div class="method-title">Data Protection Research</div>
+        <div class="method-desc">DPDP Act 2023 analysis based on the Act's text and the DPDP Rules notified in November 2025, MeitY guidance, and commentary from ICLG Fintech Laws India 2025 report and Legal 500 thought leadership on DPDP compliance obligations for fintech entities. Sri Lanka not designated as an adequate jurisdiction for cross-border transfers.</div>
+      </div>
+      <div class="method-card">
+        <div class="method-icon">🌐</div>
+        <div class="method-title">Tax &amp; DTAA Framework</div>
+        <div class="method-desc">India-UK DTAA provisions and post-2021 retrospective tax reform analysis based on Lexology article on UK buyers in India (December 2025) and OECD Pillar Two guidance applicable to UK entities making cross-border acquisitions.</div>
+      </div>
+      <div class="method-card">
+        <div class="method-icon">📄</div>
+        <div class="method-title">Contract Drafting Standards</div>
+        <div class="method-desc">Amendment drafting follows Clifford Chance "Financing Structures and Credit Risk" programme standards, LMA-style cross-border M&A documentation conventions, and LCIA arbitration clause best practice guidance.</div>
+      </div>
+    </div>
+
+    <ul class="sources-list">
+      <li>RBI PA/PG Guidelines, 2020 (as amended)</li>
+      <li>DPDP Act, 2023 (Ministry of Electronics and IT)</li>
+      <li>FEMA NDI Rules, 2019 (Ministry of Finance)</li>
+      <li>Competition Act, 2002 (as amended 2023, CCI)</li>
+      <li>Companies Act, 2013 (Ministry of Corporate Affairs)</li>
+      <li>PMLA, 2002 + FIU-IND Guidelines</li>
+      <li>NBFC Master Directions (RBI, as amended 2024)</li>
+      <li>India-UK DTAA (Ministry of Finance, GoI)</li>
+      <li>UK Bribery Act 2010 (UK Ministry of Justice)</li>
+      <li>NSI Act 2021 (UK Cabinet Office)</li>
+      <li>OECD Pillar Two Model Rules (2021)</li>
+      <li>LCIA Arbitration Rules (2020)</li>
+      <li>Global Legal Insights — M&A 2025 (India)</li>
+      <li>Chambers Fintech 2025 India Guide</li>
+      <li>Lexology — Cross-Border M&A India 2025</li>
+      <li>Legal 500 — Indian M&A Regulatory Checklist</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">Anju Yadav, Advocate <span>· Legal Portfolio</span></div>
+      <div style="margin-top:0.35rem;font-size:0.72rem;">LLB · Campus Law Centre, Faculty of Law, University of Delhi</div>
+    </div>
+    <div class="footer-links">
+      <a href="https://anjuyadavcompcart.github.io/riskcompliancecart/" target="_blank">Main Portfolio</a>
+      <a href="mailto:advanju21099@gmail.com">advanju21099@gmail.com</a>
+      <a href="https://www.linkedin.com/in/anju-yadav-0382b2261" target="_blank">LinkedIn</a>
+    </div>
+  </div>
+  <div class="footer-disclaimer">
+    <strong>Important Notice:</strong> This document is a fictional portfolio project created solely for the purpose of demonstrating legal research, document review, and transaction support skills. All companies (Apex Capital Partners LLP, PayFlow Technologies Private Limited, FinRetail Solutions Pvt. Ltd., SecureKYC Solutions Ltd.), individuals, transaction values, regulatory outcomes, and factual scenarios described in this project are entirely fabricated and do not represent any real transaction, entity, or person. No part of this document constitutes legal advice. All applicable laws cited are real and have been researched accurately. Prepared by Anju Yadav, Advocate (Campus Law Centre, Faculty of Law, University of Delhi). March 2026.
+  </div>
+  <div style="max-width:1100px;margin:2rem auto 0;padding:1.5rem 0;border-top:1px solid rgba(255,255,255,0.08);text-align:center;">
+    <p style="color:rgba(255,255,255,0.6);font-size:0.85rem;margin-bottom:1rem;">Available for M&A support, legal research, and compliance roles — open to opportunities across financial services, professional services, and advisory firms.</p>
+    <a href="https://www.linkedin.com/in/anju-yadav-0382b2261" target="_blank" style="display:inline-block;background:var(--gold);color:var(--navy);font-size:0.78rem;font-weight:800;text-transform:uppercase;letter-spacing:0.1em;padding:0.65rem 1.75rem;border-radius:2px;text-decoration:none;transition:opacity 0.2s;">Connect on LinkedIn →</a>
+    <a href="https://anjuyadavcompcart.github.io/riskcompliancecart/" target="_blank" style="display:inline-block;background:transparent;border:1px solid rgba(255,255,255,0.25);color:rgba(255,255,255,0.75);font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.1em;padding:0.65rem 1.75rem;border-radius:2px;text-decoration:none;margin-left:1rem;transition:opacity 0.2s;">View Full Portfolio →</a>
+  </div>
+</footer>
+
+<script>
+  // Tab switching
+  function showTab(id) {
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab-' + id).classList.add('active');
+    event.target.classList.add('active');
+  }
+
+  // Mobile nav
+  function toggleNav() {
+    const links = document.querySelector('.nav-links');
+    if (links.style.display === 'flex') {
+      links.style.display = 'none';
+      links.style.flexDirection = '';
+    } else {
+      links.style.display = 'flex';
+      links.style.flexDirection = 'column';
+      links.style.position = 'absolute';
+      links.style.top = '60px';
+      links.style.left = '0';
+      links.style.right = '0';
+      links.style.background = '#0d2240';
+      links.style.padding = '1rem 0';
+      links.style.zIndex = '99';
+    }
+  }
+
+  // Smooth active nav highlight on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 80) current = s.getAttribute('id');
+    });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current
+        ? 'white' : 'rgba(255,255,255,0.75)';
+      a.style.borderBottomColor = a.getAttribute('href') === '#' + current
+        ? '#d4a017' : 'transparent';
+    });
+  });
+</script>
+</body>
+</html>
